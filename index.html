@@ -1,0 +1,1423 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gambox </title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Tailwind Extra Animations -->
+<script src="https://cdn.jsdelivr.net/npm/tailwindcss-animate@1.0.7/dist/index.min.js"></script>
+
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body class="bg-[#181818]
+  font-sans">
+  
+
+
+
+
+<!-- Navbar -->
+<nav class="w-full fixed top-0 left-0 z-50 text-gray-300 px-6 sm:px-8 py-4 bg-black/50 backdrop-blur-md shadow-lg transition-all duration-500 ease-in-out">
+  <div class="flex items-center justify-between animate-fade-down">
+    
+    <!-- Left: Logo -->
+    <div class="flex items-center gap-2">
+      <img src="./change_the_logo_colo-removebg-preview.png" 
+           alt="Samurai Logo" 
+           class="h-16 w-full transition-transform duration-500">
+    </div>
+
+    <!-- Center Menu (hidden on mobile) -->
+    <ul class="hidden md:flex items-center gap-8 text-sm font-medium">
+      <li><a href="#" class="text-lime-400 border-b-2 border-lime-400 pb-1 font-semibold transition-all duration-300">HOME</a></li>
+      <li><a href="#" class="transition-all duration-300 hover:text-white hover:tracking-wider">SERVICES</a></li>
+      <li><a href="#" class="transition-all duration-300 hover:text-white hover:tracking-wider">PRICES</a></li>
+      <li><a href="#" class="transition-all duration-300 hover:text-white hover:tracking-wider">FAQ</a></li>
+      <li><a href="#" class="transition-all duration-300 hover:text-white hover:tracking-wider">PARTNERSHIP</a></li>
+      <li><a href="#" class="transition-all duration-300 hover:text-white hover:tracking-wider">ABOUT US</a></li>
+    </ul>
+
+    <!-- Right: Buttons + Mobile Hamburger -->
+    <div class="flex items-center gap-4">
+      <!-- Contact Us Button -->
+      <button class="relative hidden md:flex px-5 py-2 text-sm text-white border border-gray-600 rounded-md items-center gap-2 hover:border-lime-400 transition-all duration-500 hover:scale-105 hover:shadow-lg">
+        CONTACT US
+      </button>
+
+      <!-- Icon Button (hidden on mobile) -->
+      <button class="hidden md:flex p-2 border border-gray-600 rounded-md hover:border-white transition-all duration-500 hover:rotate-6">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" class="h-5 w-5">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6h8m0 0v8m0-8l-8 8-4-4-4 4"/>
+        </svg>
+      </button>
+
+      <!-- Mobile Menu Button -->
+      <button id="menu-toggle" class="md:hidden p-2 rounded-md text-gray-400 hover:bg-white/10 hover:text-white transition duration-300">
+        <svg id="menu-open" xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+        </svg>
+        <svg id="menu-close" xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 hidden" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+
+  <!-- Mobile Offcanvas Menu -->
+  <div id="mobile-menu" class="hidden md:hidden mt-4 space-y-2">
+    <a href="#" class="block px-3 py-2 rounded-md bg-lime-500 text-white transition-all duration-300 hover:scale-105">HOME</a>
+    <a href="#" class="block px-3 py-2 rounded-md hover:bg-gray-800 hover:text-white transition-all duration-300 hover:translate-x-2">SERVICES</a>
+    <a href="#" class="block px-3 py-2 rounded-md hover:bg-gray-800 hover:text-white transition-all duration-300 hover:translate-x-2">PRICES</a>
+    <a href="#" class="block px-3 py-2 rounded-md hover:bg-gray-800 hover:text-white transition-all duration-300 hover:translate-x-2">FAQ</a>
+    <a href="#" class="block px-3 py-2 rounded-md hover:bg-gray-800 hover:text-white transition-all duration-300 hover:translate-x-2">PARTNERSHIP</a>
+    <a href="#" class="block px-3 py-2 rounded-md hover:bg-gray-800 hover:text-white transition-all duration-300 hover:translate-x-2">ABOUT US</a>
+    <a href="#" class="block px-3 py-2 rounded-md border border-gray-600 text-center text-white hover:bg-gray-800 transition-all duration-300 hover:scale-105">CONTACT US</a>
+  </div>
+</nav>
+
+<div class="relative w-full h-screen overflow-hidden">
+  <!-- Background Video -->
+  <video autoplay muted loop playsinline
+    class="absolute top-0 left-0 w-full h-full object-cover will-change-transform animate-zoom-slow">
+    <source src="./SSYouTube.online_Forza Motorsport - Official Trailer - Xbox & Bethesda Games Showcase 2022_1080p.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+  </video>
+
+  <!-- Dark Overlay -->
+  <div class="absolute top-0 left-0 w-full h-full bg-black/40"></div>
+
+  <!-- Content -->
+  <div class="relative z-10 flex items-center justify-start h-full px-8 md:px-20">
+    <div class="max-w-xl text-white space-y-6 animate-fade-up">
+      
+      <!-- Logo or Title -->
+      <img src="./top sellers/logo_motorsport_white_a15ae354d6.svg"  
+           alt="Game Logo"  
+           class="w-[300px] mt-1 mr-2 animate-fade-right ani-delay-200" />
+     
+      <!-- Headline -->
+      <h1 class="text-4xl md:text-5xl font-bold animate-fade-up ani-delay-300">
+        CARS.<br>COMMUNITY.<br>CREATIVITY.
+      </h1>
+
+      <!-- Description -->
+      <p class="text-lg md:text-xl leading-relaxed animate-fade-up ani-delay-500">
+        The legendary Japanese track is back alongside one of the top-requested features for Motorsport: Open Track Day and Drift Meetups.
+      </p>
+
+      <!-- Button -->
+      <button class="bg-lime-400 hover:bg-gray-200 text-black font-semibold px-6 py-3 rounded-full transition-all duration-500 hover:scale-110 hover:shadow-xl animate-fade-up ani-delay-700">
+        Purchase now
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- Tailwind CDN -->
+<script src="https://cdn.tailwindcss.com"></script>
+
+<!-- Custom animations (no plugin needed) -->
+<style>
+  @layer utilities {
+    @keyframes fade-up {
+      from { opacity: 0; transform: translateY(14px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes fade-down {
+      from { opacity: 0; transform: translateY(-14px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes fade-left {
+      from { opacity: 0; transform: translateX(14px); }
+      to   { opacity: 1; transform: translateX(0); }
+    }
+    @keyframes fade-right {
+      from { opacity: 0; transform: translateX(-14px); }
+      to   { opacity: 1; transform: translateX(0); }
+    }
+    @keyframes zoom-slow {
+      from { transform: scale(1); }
+      to   { transform: scale(1.08); }
+    }
+
+    .animate-fade-up    { animation: fade-up .8s ease-out both; }
+    .animate-fade-down  { animation: fade-down .7s ease-out both; }
+    .animate-fade-left  { animation: fade-left .6s ease-out both; }
+    .animate-fade-right { animation: fade-right .6s ease-out both; }
+    .animate-zoom-slow  { animation: zoom-slow 28s linear infinite alternate; }
+
+    /* simple animation delays */
+    .ani-delay-200 { animation-delay: .2s; }
+    .ani-delay-300 { animation-delay: .3s; }
+    .ani-delay-500 { animation-delay: .5s; }
+    .ani-delay-700 { animation-delay: .7s; }
+  }
+</style>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- Tabs -->
+<div class="flex justify-center gap-4 py-6 mt-20">
+  <button class="px-6 py-2 rounded-full bg-lime-400 text-black font-medium transition-transform duration-300 hover:scale-105 hover:shadow-lg">
+    Now available
+  </button>
+  <button class="px-6 py-2 rounded-full bg-[#1e293b] text-lime-300 hover:text-white transition-all duration-300 hover:scale-105 hover:shadow-lg">
+    Coming soon
+  </button>
+</div>
+
+<!-- Slider Section -->
+<section class="relative mx-auto px-6 p-8 max-w-7xl mx-auto">
+
+  <!-- Left Arrow -->
+  <button class="absolute left-0 top-1/2 -translate-y-1/2 
+               z-10 bg-lime-400 text-black w-12 h-12 flex items-center justify-center 
+               rounded-full shadow-lg hover:bg-gray-200 transition duration-300 hover:scale-110">
+    &#10094;
+  </button>
+
+  <!-- Cards Container -->
+  <div class="flex gap-5 overflow-x-auto scrollbar-hide scroll-smooth px-10">
+    
+    <!-- Card 1 -->
+    <div class="bg-[#1c1c1c] rounded-2xl shadow-lg min-w-[280px] max-w-[300px] flex-shrink-0 
+                transition-transform duration-500 hover:scale-105 hover:shadow-2xl">
+      <div class="border-8 border-[#1c1c1c] rounded-t-2xl overflow-hidden">
+        <img src="./days-gone-.webp" alt="Days Gone" 
+             class="w-full object-cover transition-transform duration-500 hover:scale-110">
+      </div>
+      <div class="p-5">
+        <h3 class="text-lg font-semibold mb-2 text-white">Days Gone</h3>
+        <p class="text-sm text-gray-300 mb-4">
+          Step into the dirt flecked shoes of former outlaw biker Deacon St. John and brave
+          the unpredictable challenges of a post-apocalyptic open-world set in the Pacific Northwest.
+        </p>
+        <a href="#" class="inline-block bg-lime-400 text-black font-medium px-4 py-2 rounded-full 
+                          transition duration-300 hover:bg-lime-500 hover:scale-105">
+          Find out more
+        </a>
+      </div>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="bg-[#1c1c1c] rounded-2xl shadow-lg min-w-[280px] max-w-[300px] flex-shrink-0 
+                transition-transform duration-500 hover:scale-105 hover:shadow-2xl">
+      <div class="border-8 border-[#1c1c1c] rounded-t-2xl overflow-hidden">
+        <img src="./top sellers/man.avif" alt="Spider Man" 
+             class="w-full object-cover transition-transform duration-500 hover:scale-110">
+      </div>
+      <div class="p-5">
+        <h3 class="text-lg font-semibold mb-2 text-white">Marvel's Spider-Man: Miles Morales</h3>
+        <p class="text-sm text-gray-300 mb-4">
+          Experience the rise of Miles Morales as the new hero masters incredible, explosive new powers to become his own Spider-Man.
+        </p>
+        <a href="#" class="inline-block bg-lime-400 text-black font-medium px-4 py-2 rounded-full 
+                          transition duration-300 hover:bg-lime-500 hover:scale-105">
+          Find out more
+        </a>
+      </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="bg-[#1c1c1c] rounded-2xl shadow-lg min-w-[280px] max-w-[300px] flex-shrink-0 
+                transition-transform duration-500 hover:scale-105 hover:shadow-2xl">
+      <div class="border-8 border-[#1c1c1c] rounded-t-2xl overflow-hidden">
+        <img src="./top sellers/god.jpg" alt="God of War" 
+             class="w-full object-cover transition-transform duration-500 hover:scale-110">
+      </div>
+      <div class="p-5">
+        <h3 class="text-lg font-semibold mb-2 text-white">God of War Ragnarök</h3>
+        <p class="text-sm text-gray-300 mb-4">
+          Embark on an epic and heartfelt journey as Kratos and Atreus struggle with holding on and letting go.
+        </p>
+        <a href="#" class="inline-block bg-lime-400 text-black font-medium px-4 py-2 rounded-full 
+                          transition duration-300 hover:bg-lime-500 hover:scale-105">
+          Find out more
+        </a>
+      </div>
+    </div>
+
+    <!-- Card 4 -->
+    <div class="bg-[#1c1c1c] rounded-2xl shadow-lg min-w-[280px] max-w-[300px] flex-shrink-0 
+                transition-transform duration-500 hover:scale-105 hover:shadow-2xl">
+      <div class="border-8 border-[#1c1c1c] rounded-t-2xl overflow-hidden">
+        <img src="./top sellers/marvel.jpg" alt="Guardians" 
+             class="w-full object-cover transition-transform duration-500 hover:scale-110">
+      </div>
+      <div class="p-5">
+        <h3 class="text-lg font-semibold mb-2 text-white">Marvel's Guardians of the Galaxy</h3>
+        <p class="text-sm text-gray-300 mb-4">
+          Lead as Star-Lord in an out-of-this-world adventure from Eidos-Montréal.
+        </p>
+        <a href="#" class="inline-block bg-lime-400 text-black font-medium px-4 py-2 rounded-full 
+                          transition duration-300 hover:bg-lime-500 hover:scale-105">
+          Find out more
+        </a>
+      </div>
+    </div>
+
+    <!-- Card 5 -->
+    <div class="bg-[#1c1c1c] rounded-2xl shadow-lg min-w-[280px] max-w-[300px] flex-shrink-0 
+                transition-transform duration-500 hover:scale-105 hover:shadow-2xl">
+      <div class="border-8 border-[#1c1c1c] rounded-t-2xl overflow-hidden">
+        <img src="./top sellers/fh.9ac09d39-064d-466c-81ca-2f1b6f0b95c5" alt="Forza Horizon" 
+             class="w-full object-cover transition-transform duration-500 hover:scale-110">
+      </div>
+      <div class="p-5">
+        <h3 class="text-lg font-semibold mb-2 text-white">Forza Horizon 5</h3>
+        <p class="text-sm text-gray-300 mb-4">
+          Explore the open world landscapes of Mexico with limitless driving action in hundreds of the world’s greatest cars.
+        </p>
+        <a href="#" class="inline-block bg-lime-400 text-black font-medium px-4 py-2 rounded-full 
+                          transition duration-300 hover:bg-lime-500 hover:scale-105">
+          Find out more
+        </a>
+      </div>
+    </div>
+
+    <!-- Card 6 -->
+    <div class="bg-[#1c1c1c] rounded-2xl shadow-lg min-w-[280px] max-w-[300px] flex-shrink-0 
+                transition-transform duration-500 hover:scale-105 hover:shadow-2xl">
+      <div class="border-8 border-[#1c1c1c] rounded-t-2xl overflow-hidden">
+        <img src="./top sellers/whh.jpg" alt="Wuchang" 
+             class="w-full object-cover transition-transform duration-500 hover:scale-110">
+      </div>
+      <div class="p-5">
+        <h3 class="text-lg font-semibold mb-2 text-white">WUCHANG: Fallen Feathers</h3>
+        <p class="text-sm text-gray-300 mb-4">
+          Battle twisted monsters in a dark and fantastical Soulslike adventure.
+        </p>
+        <a href="#" class="inline-block bg-lime-400 text-black font-medium px-4 py-2 rounded-full 
+                          transition duration-300 hover:bg-lime-500 hover:scale-105">
+          Find out more
+        </a>
+      </div>
+    </div>
+
+    <!-- Card 7 -->
+    <div class="bg-[#1c1c1c] rounded-2xl shadow-lg min-w-[280px] max-w-[300px] flex-shrink-0 
+                transition-transform duration-500 hover:scale-105 hover:shadow-2xl">
+      <div class="border-8 border-[#1c1c1c] rounded-t-2xl overflow-hidden">
+        <img src="./top sellers/terminull-brigade-3wq0v.jpg" alt="Terminull Brigade" 
+             class="w-full object-cover transition-transform duration-500 hover:scale-110">
+      </div>
+      <div class="p-5">
+        <h3 class="text-lg font-semibold mb-2 text-white">Terminull Brigade™</h3>
+        <p class="text-sm text-gray-300 mb-4">
+          Rise in the virtual rebellion together with other players, or alone. Master distinct playstyles and customizable builds.
+        </p>
+        <a href="#" class="inline-block bg-lime-400 text-black font-medium px-4 py-2 rounded-full 
+                          transition duration-300 hover:bg-lime-500 hover:scale-105">
+          Find out more
+        </a>
+      </div>
+    </div>
+
+    <!-- Card 8 -->
+    <div class="bg-[#1c1c1c] rounded-2xl shadow-lg min-w-[280px] max-w-[300px] flex-shrink-0 
+                transition-transform duration-500 hover:scale-105 hover:shadow-2xl">
+      <div class="border-8 border-[#1c1c1c] rounded-t-2xl overflow-hidden">
+        <img src="./top sellers/silent-hill-f-1q1eg.jpg" alt="Silent Hill f" 
+             class="w-full object-cover transition-transform duration-500 hover:scale-110">
+      </div>
+      <div class="p-5">
+        <h3 class="text-lg font-semibold mb-2 text-white">Silent Hill f</h3>
+        <p class="text-sm text-gray-300 mb-4">
+          Find the beauty in terror in this psychological horror.
+        </p>
+        <a href="#" class="inline-block bg-lime-400 text-black font-medium px-4 py-2 rounded-full 
+                          transition duration-300 hover:bg-lime-500 hover:scale-105">
+          Find out more
+        </a>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Right Arrow -->
+  <button class="absolute right-0 top-1/2 -translate-y-1/2 
+               z-10 bg-lime-400 text-black w-12 h-12 flex items-center justify-center 
+               rounded-full shadow-lg hover:bg-gray-200 transition duration-300 hover:scale-110">
+    &#10095;
+  </button>
+</section>
+
+<!-- Hide scrollbar -->
+<style>
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+</style>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="flex flex-col md:flex-row w-full h-screen  text-white font-sans overflow-hidden p-8 max-w-7xl mx-auto">
+  <!-- Left: Background Image Section -->
+  <div class="relative md:w-2/3 w-full h-[60vh] md:h-full overflow-hidden group">
+    <img src="./Jason_and_Lucia_02_With_Logos_landscape.jpg" 
+         alt="GTA VI Background" 
+         class="w-full h-full object-cover">
+
+    <!-- Overlay Text -->
+    <div class="absolute top-8 left-8 text-white opacity-0 translate-y-6 transition-all duration-700 group-hover:opacity-100 group-hover:translate-y-0">
+    </div>
+  </div>
+
+  <!-- Right: CTA Panel -->
+  <div class="md:w-1/3 w-full bg-[#1c1c1c] flex flex-col justify-center items-start px-8 py-12 space-y-6 
+              animate-[fadeInRight_1s_ease-in-out]">
+    <div class="opacity-0 animate-[fadeInUp_1s_ease-in-out_0.3s_forwards]">
+      <p class="text-sm text-gray-400">Grand Theft Auto VI</p>
+      <h2 class="text-2xl font-bold mt-2">Watch Trailer 2 Now</h2>
+    </div>
+
+    <a href="#" class="bg-lime-400 text-black font-semibold py-3 px-6 rounded 
+                      transform transition duration-300 hover:scale-105 hover:shadow-lg hover:bg-gray-200">
+      LEARN MORE
+    </a>
+
+    <!-- Rockstar Logo -->
+    <div class="mt-auto opacity-0 animate-[fadeInUp_1s_ease-in-out_0.6s_forwards]">
+      <img src="./top sellers/rock-removebg-preview.png" alt="Rockstar Logo" class="w-10 h-10 hover:scale-110 transition-transform duration-300">
+    </div>
+
+    <!-- Slider Dots -->
+    <div class="flex space-x-2 mt-4">
+      <span class="w-2 h-2 rounded-full bg-white transition-all duration-300 hover:scale-125 hover:bg-lime-400"></span>
+      <span class="w-2 h-2 rounded-full bg-gray-500 transition-all duration-300 hover:scale-125 hover:bg-lime-400"></span>
+      <span class="w-2 h-2 rounded-full bg-gray-500 transition-all duration-300 hover:scale-125 hover:bg-lime-400"></span>
+    </div>
+  </div>
+</div>
+
+<!-- Tailwind Custom Animations -->
+<style>
+@keyframes fadeInRight {
+  0% {opacity:0; transform:translateX(40px);}
+  100% {opacity:1; transform:translateX(0);}
+}
+@keyframes fadeInUp {
+  0% {opacity:0; transform:translateY(40px);}
+  100% {opacity:1; transform:translateY(0);}
+}
+</style>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="flex justify-center items-center text-center border border-lime-400 mx-20 my-16 py-12 px-6 
+            rounded-lg transition duration-500 hover:shadow-[0_0_25px_#a3e635] 
+            animate-[fadeIn_1s_ease-in-out]">
+  <div>
+    <h2 class="text-3xl font-bold text-white mb-4 opacity-0 animate-[fadeInUp_1s_ease-in-out_forwards]">
+      Which console is right for you?
+    </h2>
+    <a href="#"
+       class="inline-flex items-center font-bold text-white hover:text-lime-400 transition group">
+      COMPARE CONSOLES
+      <span class="ml-2 transform transition-transform duration-300 group-hover:translate-x-1">›</span>
+    </a>
+  </div>
+</div>
+
+<!-- Tailwind Custom Animations -->
+<style>
+@keyframes fadeIn {
+  0% {opacity:0;}
+  100% {opacity:1;}
+}
+@keyframes fadeInUp {
+  0% {opacity:0; transform:translateY(20px);}
+  100% {opacity:1; transform:translateY(0);}
+}
+</style>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<h1 class="text-6xl md:text-8xl font-bold text-white mb-6 uppercase text-center 
+           opacity-0 animate-[fadeInDown_1s_ease-in-out_forwards]">
+  XBOX CONSOLES
+</h1>
+
+<div class="parallelogram mx-auto mb-6 opacity-0 animate-[fadeIn_1s_ease-in-out_0.5s_forwards]"></div>
+
+<style>
+  .parallelogram {
+    width: 60px;
+    height: 20px;
+    background-color: #A6F100; /* Xbox green */
+    transform: skewX(-20deg);
+  }
+
+  @keyframes fadeIn {
+    0% {opacity:0;}
+    100% {opacity:1;}
+  }
+  @keyframes fadeInDown {
+    0% {opacity:0; transform:translateY(-30px);}
+    100% {opacity:1; transform:translateY(0);}
+  }
+  @keyframes fadeInUp {
+    0% {opacity:0; transform:translateY(30px);}
+    100% {opacity:1; transform:translateY(0);}
+  }
+</style>
+
+<!-- Console Section -->
+<div class="flex p-8 justify-center items-center space-x-8">
+  
+  <!-- Xbox Series X -->
+  <div class="flex flex-col items-center text-center opacity-0 animate-[fadeInUp_1s_ease-in-out_0.7s_forwards]">
+    <img src="./ab7bdb6a-1459-4a95-bee9-4fa025709c13.png" 
+         alt="Xbox Series X" 
+         class="w-68 h-auto transform transition-transform duration-500 hover:scale-105 " />
+    <h2 class="mt-4 text-2xl font-bold uppercase text-white">XBOX SERIES X</h2>
+    <p class="mt-2 text-white">The fastest, most powerful Xbox ever.</p>
+    <a href="#" class="mt-4 text-lime-500 font-semibold uppercase tracking-wider hover:underline transition">LEARN MORE &gt;</a>
+  </div>
+
+  <!-- Xbox Series S -->
+  <div class="flex flex-col items-center text-center opacity-0 animate-[fadeInUp_1s_ease-in-out_1s_forwards]">
+    <img src="./3cb07aa8-e5e8-4c3b-a59f-3d161a430c60.png" 
+         alt="Xbox Series S" 
+         class="w-68 h-auto transform transition-transform duration-500 hover:scale-105 " />
+    <h2 class="mt-4 text-2xl font-bold uppercase text-white">XBOX SERIES S</h2>
+    <p class="mt-2 text-white">The best value in gaming.</p>
+    <a href="#" class="mt-4 text-lime-500 font-semibold uppercase tracking-wider hover:underline transition">LEARN MORE &gt;</a>
+  </div>
+</div>
+
+<!-- Info Section -->
+<div class="bg-[#181818] text-white py-16 px-4 text-center opacity-0 animate-[fadeIn_1s_ease-in-out_1.3s_forwards]">
+  <!-- Green Accent Bar -->
+  <div class="mx-auto w-12 h-2 bg-lime-500 mb-6 animate-pulse"></div>
+
+  <!-- Main Heading -->
+  <h1 class="text-3xl md:text-4xl font-semibold mb-4">
+    Play more, wait less
+  </h1>
+
+  <!-- Subheading -->
+  <p class="text-sm md:text-base text-gray-300 max-w-xl mx-auto mb-2">
+    Play the most of every game minute with Quick Resume, lightning fast load-times, and gameplay of up to 120 FPS*—all powered by Xbox Velocity Architecture.
+  </p>
+
+  <!-- Footnote -->
+  <p class="text-xs text-gray-500 mt-2">
+    *Framerates vary by game.
+  </p>
+</div>
+
+<!-- Video Section -->
+<video autoplay 
+       muted 
+       loop 
+       playsinline 
+       src="./b6291eb4-c026-4208-a82f-e306edbbf414.mp4"
+       class="w-full h-auto mt-6 rounded-lg shadow-lg transition duration-700 ">
+</video>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      
+
+
+
+
+<div class="bg-[#181818] text-white py-16 px-4 text-center">
+  <!-- Heading -->
+  <h1 class="text-3xl md:text-5xl font-extrabold leading-tight mb-4 opacity-0 animate-[fadeInDown_1s_ease-in-out_forwards]">
+    THOUSANDS<br />
+    OF GAMES<br />
+    READY TO PLAY
+  </h1>
+
+  <!-- Game Tiles Section -->
+  <div class="flex flex-wrap justify-center gap-9 mt-8">
+    <img src="./Untitled-design-32.webp" alt="Outlaws" 
+         class="w-32 md:w-40 lg:w-48 transform transition duration-500 hover:scale-110 hover:drop-shadow-[0_0_25px_#8B4513]
+ opacity-0 animate-[fadeInUp_1s_ease-in-out_0.3s_forwards]" />
+
+    <img src="./top sellers/spyer.jpg" alt="Call of Duty" 
+         class="w-32 md:w-40 lg:w-48 transform transition duration-500 hover:scale-110 hover:drop-shadow-[0_0_25px_#FF0000] opacity-0 animate-[fadeInUp_1s_ease-in-out_0.5s_forwards]" />
+
+    <img src="./top sellers/MV5BNzQxNDM2ODg1MF5BMl5BanBnXkFtZTgwMjYwMjA3MzI@._V1_.jpg" alt="Avowed" 
+         class="w-32 md:w-40 lg:w-48 transform transition duration-500 hover:scale-110 hover:drop-shadow-[0_0_25px_#FF0000]
+ opacity-0 animate-[fadeInUp_1s_ease-in-out_0.7s_forwards]" />
+
+    <img src="./top sellers/cyberpunk-2077.jpg" alt="Cyberpunk 2077" 
+         class="w-32 md:w-40 lg:w-48 transform transition duration-500 hover:scale-110 hover:drop-shadow-[0_0_25px_#FFFF00]
+ opacity-0 animate-[fadeInUp_1s_ease-in-out_0.9s_forwards]" />
+
+    <img src="./top sellers/WDA_StorePortrait_1200x1600_1200x1600-75d21fb44d647ad69967ae1bb0ab0cbc.jpg" alt="Senua" 
+         class="w-32 md:w-40 lg:w-48 transform transition duration-500 hover:scale-110 hover:drop-shadow-[0_0_25px_#87CEEB]
+
+ opacity-0 animate-[fadeInUp_1s_ease-in-out_1.1s_forwards]" />
+  </div>
+
+  <!-- Description -->
+  <p class="text-sm md:text-base text-gray-300 max-w-2xl mx-auto mt-6 opacity-0 animate-[fadeInUp_1s_ease-in-out_1.3s_forwards]">
+    Enjoy games from four generations of Xbox, with hundreds of high-quality titles and new games added all the time.
+  </p>
+</div>
+
+<!-- Game Pass Section -->
+<div class="text-center py-12 px-4 opacity-0 animate-[fadeIn_1s_ease-in-out_1.5s_forwards]">
+  <h2 class="text-lime-500 font-bold text-xl mb-2 animate-pulse">GAME PASS</h2>
+  <h3 class="text-white text-lg font-semibold mb-2">
+    Discover your next favourite game
+  </h3>
+  <p class="text-gray-500 text-sm max-w-xl mx-auto">
+    Get the most out of your next-gen Xbox console and PC with hundreds of games to play. Plus, enjoy hundreds of high-quality console and PC games with friends.
+  </p>
+  <a href="#" class="text-lime-400 font-semibold mt-2 inline-block transition duration-300 hover:scale-110 hover:text-white">
+    Learn more
+  </a>
+</div>
+
+<!-- Animations -->
+<style>
+@keyframes fadeIn {
+  0% {opacity:0;}
+  100% {opacity:1;}
+}
+@keyframes fadeInDown {
+  0% {opacity:0; transform:translateY(-30px);}
+  100% {opacity:1; transform:translateY(0);}
+}
+@keyframes fadeInUp {
+  0% {opacity:0; transform:translateY(30px);}
+  100% {opacity:1; transform:translateY(0);}
+}
+</style>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- new release -->
+<div class="p-8 max-w-7xl mx-auto">
+  
+  <!-- Header -->
+  <div class="p-4 text-white font-semibold flex items-center justify-between">
+    <h2 class="text-lg font-semibold">Top New Releases</h2>
+    <div class="flex space-x-2">
+      <button class="bg-gray-800 hover:bg-gray-700 rounded-full p-2 focus:outline-none transition">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7" />
+        </svg>
+      </button>
+      <button class="bg-gray-800 hover:bg-gray-700 rounded-full p-2 focus:outline-none transition">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+        </svg>
+      </button>
+    </div>
+  </div>
+  
+  <!-- Grid -->
+  <div class="grid grid-cols-1 md:grid-cols-5 gap-4">
+    
+    <!-- Game Card -->
+    <div class="bg-[#1c1c1c] rounded-lg overflow-hidden shadow-lg flex flex-col cursor-pointer 
+                transform transition duration-300 hover:scale-105 hover:shadow-2xl">
+      <img src="./GkzpZiqXgAYCOvU.jpg" alt="Game Cover" 
+           class="w-full object-contain rounded-t-lg bg-black" />
+      <div class="p-4 flex-1 flex flex-col justify-between">
+        <div>
+          <p class="text-sm text-gray-400 mb-1">Base Game</p>
+          <h3 class="text-lg text-white font-semibold mb-2">Grand Theft Auto V Enhanced</h3>
+          <p class="text-base text-white font-semibold">₹2,499</p>
+        </div>
+      </div>
+    </div>
+    
+    <!-- Game 2 -->
+    <div class="bg-[#1c1c1c] rounded-lg overflow-hidden shadow-lg flex flex-col cursor-pointer 
+                transform transition duration-300 hover:scale-105 hover:shadow-2xl">
+      <img src="./top sellers/81jTHoH4yKL._UF1000,1000_QL80_.jpg" alt="Game Cover" 
+           class="w-full object-contain rounded-t-lg bg-black" />
+      <div class="p-4 flex-1 flex flex-col justify-between">
+        <div>
+          <p class="text-sm text-gray-400 mb-1">Base Game</p>
+          <h3 class="text-lg text-white font-semibold mb-2">Assassin's Creed Shadows</h3>
+          <p class="text-base text-white font-semibold">₹4,899</p>
+        </div>
+      </div>
+    </div>
+  
+    <!-- Game 3 -->
+    <div class="bg-[#1c1c1c] rounded-lg overflow-hidden shadow-lg flex flex-col cursor-pointer 
+                transform transition duration-300 hover:scale-105 hover:shadow-2xl">
+      <img src="./top sellers/15dd9f9368aa87c9b2dcaf58e1856e8cca01b6e595331858.avif" alt="Game Cover" 
+           class="w-full object-contain rounded-t-lg bg-black" />
+      <div class="p-4 flex-1 flex flex-col justify-between">
+        <div>
+          <p class="text-sm text-gray-400 mb-1">Base Game</p>
+          <h3 class="text-lg text-white font-semibold mb-2">Clair Obscur: Expedition 33</h3>
+          <p class="text-base text-white font-semibold">₹2,999</p>
+        </div>
+      </div>
+    </div>
+    
+    <!-- Game 4 -->
+    <div class="bg-[#1c1c1c] rounded-lg overflow-hidden shadow-lg flex flex-col cursor-pointer 
+                transform transition duration-300 hover:scale-105 hover:shadow-2xl">
+      <img src="./top sellers/ready.35017ade-207d-4d87-811e-3e41624595ad" alt="Game Cover" 
+           class="w-full object-contain rounded-t-lg bg-black" />
+      <div class="p-4 flex-1 flex flex-col justify-between">
+        <div>
+          <p class="text-sm text-gray-400 mb-1">Base Game</p>
+          <h3 class="text-lg text-white font-semibold mb-2">Ready or Not</h3>
+          <p class="text-base text-white font-semibold">₹1,789</p>
+          <div class="mt-2">
+            <span class="bg-blue-500 text-white text-xs px-2 py-1 rounded-full">-20%</span>
+            <span class="ml-2 line-through text-gray-400 text-sm">₹2,999</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <!-- Game 5 -->
+    <div class="bg-[#1c1c1c] rounded-lg overflow-hidden shadow-lg flex flex-col cursor-pointer 
+                transform transition duration-300 hover:scale-105 hover:shadow-2xl">
+      <img src="./top sellers/MV5BODIwYWZmYWMtYTliNC00YWQ5LTg5ZmEtNTZhNmUxNjdiMzNiXkEyXkFqcGc@._V1_.jpg" alt="Game Cover" 
+           class="w-full object-contain rounded-t-lg bg-black" />
+      <div class="p-4 flex-1 flex flex-col justify-between">
+        <div>
+          <p class="text-sm text-gray-400 mb-1">Base Game</p>
+          <h3 class="text-lg text-white font-semibold mb-2">The Last of Us Part II Remastered</h3>
+          <p class="text-base text-white font-semibold">₹3,299</p>
+        </div>
+      </div>
+    </div>
+    
+  </div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- topsellers section -->
+<div class="flex justify-center p-4 p-8 max-w-7xl mx-auto text-white">
+  <div class="max-w-7xl w-full grid md:grid-cols-3 gap-4">
+    
+    <!-- Top Sellers -->
+    <div class="flex-1 min-w-[280px] animate-fadeIn">
+      <h2 class="font-semibold mb-2 cursor-pointer hover:underline transition-all duration-300 hover:text-lime-400">Top Sellers &gt;</h2>
+      <div class="space-y-2">
+        
+        <!-- Card -->
+        <div class="flex items-center justify-between px-2 py-2 hover:bg-gray-800 rounded cursor-pointer transition-all duration-300 transform hover:scale-[1.02] hover:shadow-lg">
+          <div class="flex items-center space-x-2">
+            <div class="w-12 h-12 bg-gray-700 rounded overflow-hidden">
+              <img src="./top sellers/ea-sports-fc-26-nordic.jpg" alt="" class="w-full h-full object-cover transition-transform duration-300 hover:scale-110">
+            </div>
+            <div class="flex flex-col">
+              <span class="font-semibold text-sm">EA SPORTS FC™ 26 Standard...</span>
+              <span class="text-xs text-gray-400">Available 09/26/25</span>
+            </div>
+          </div>
+          <button class="bg-green-600 text-white px-3 py-1 rounded text-sm transition-all duration-300 hover:bg-green-500 hover:scale-105">Play</button>
+        </div>
+
+        <!-- Repeated card -->
+        <div class="flex items-center justify-between px-2 py-2 hover:bg-gray-800 rounded cursor-pointer transition-all duration-300 transform hover:scale-[1.02] hover:shadow-lg">
+          <div class="flex items-center space-x-2">
+            <div class="w-12 h-12 bg-gray-700 rounded overflow-hidden">
+              <img src="./top sellers/Borderlands_4_cover_art.jpg" alt="" class="w-full h-full object-cover transition-transform duration-300 hover:scale-110">
+            </div>
+            <div class="flex flex-col">
+              <span class="font-semibold text-sm">Borderlands®4</span>
+              <span class="text-xs text-gray-400">Available 09/12/25</span>
+            </div>
+          </div>
+          <span class="text-sm font-semibold">₹3,999</span>
+        </div>
+
+        <!-- More cards -->
+        <div class="flex items-center justify-between px-2 py-2 hover:bg-gray-800 rounded cursor-pointer transition-all duration-300 transform hover:scale-[1.02] hover:shadow-lg">
+          <div class="flex items-center space-x-2">
+            <div class="w-12 h-12 bg-gray-700 rounded overflow-hidden">
+              <img src="./top sellers/images.jpg" alt="" class="w-full h-full object-cover transition-transform duration-300 hover:scale-110">
+            </div>
+            <div class="flex flex-col">
+              <span class="font-semibold text-sm">Dead by Daylight</span>
+            </div>
+          </div>
+          <span class="text-sm font-semibold">₹1,159</span>
+        </div>
+
+        <div class="flex items-center justify-between px-2 py-2 hover:bg-gray-800 rounded cursor-pointer transition-all duration-300 transform hover:scale-[1.02] hover:shadow-lg">
+          <div class="flex items-center space-x-2">
+            <div class="w-12 h-12 bg-gray-700 rounded overflow-hidden">
+              <img src="./top sellers/Alan_Wake_2_box_art.jpg" alt="" class="w-full h-full object-cover transition-transform duration-300 hover:scale-110">
+            </div>
+            <div class="flex flex-col">
+              <span class="font-semibold text-sm">Alan Wake 2</span>
+            </div>
+          </div>
+          <span class="text-sm font-semibold">₹2,748</span>
+        </div>
+
+        <div class="flex items-center justify-between px-2 py-2 hover:bg-gray-800 rounded cursor-pointer transition-all duration-300 transform hover:scale-[1.02] hover:shadow-lg">
+          <div class="flex items-center space-x-2">
+            <div class="w-12 h-12 bg-gray-700 rounded overflow-hidden">
+              <img src="./top sellers/Battlefield_2042_cover_art.jpg" alt="" class="w-full h-full object-cover transition-transform duration-300 hover:scale-110">
+            </div>
+            <div class="flex flex-col">
+              <span class="font-semibold text-sm">Battlefield™ 2042</span>
+            </div>
+          </div>
+          <span class="text-sm font-semibold">₹149.95</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Most Played -->
+    <div class="flex-1 min-w-[280px] animate-fadeIn delay-200">
+      <h2 class="font-semibold mb-2 cursor-pointer hover:underline transition-all duration-300 hover:text-lime-400">Most Played &gt;</h2>
+      <div class="space-y-2">
+        
+        <!-- Cards repeated with same effect -->
+        <div class="flex items-center justify-between px-2 py-2 hover:bg-gray-800 rounded cursor-pointer transition-all duration-300 transform hover:scale-[1.02] hover:shadow-lg">
+          <div class="flex items-center space-x-2">
+            <div class="w-12 h-12 bg-gray-700 rounded overflow-hidden">
+              <img src="./top sellers/fortnite.jpg" alt="" class="w-full h-full object-cover transition-transform duration-300 hover:scale-110">
+            </div>
+            <div class="flex flex-col">
+              <span class="font-semibold text-sm">Fortnite</span>
+              <span class="text-xs text-gray-400">Free</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="flex items-center justify-between px-2 py-2 hover:bg-gray-800 rounded cursor-pointer transition-all duration-300 transform hover:scale-[1.02] hover:shadow-lg">
+          <div class="flex items-center space-x-2">
+            <div class="w-12 h-12 bg-gray-700 rounded overflow-hidden">
+              <img src="./top sellers/EGS_RocketLeague_PsyonixLLC_S2_1200x1600-11616f9d64ab28e808baa8ba7f656d89.jpg" alt="" class="w-full h-full object-cover transition-transform duration-300 hover:scale-110">
+            </div>
+            <div class="flex flex-col">
+              <span class="font-semibold text-sm">Rocket League®</span>
+              <span class="text-xs text-gray-400">Free</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="flex items-center justify-between px-2 py-2 hover:bg-gray-800 rounded cursor-pointer transition-all duration-300 transform hover:scale-[1.02] hover:shadow-lg">
+          <div class="flex items-center space-x-2">
+            <div class="w-12 h-12 bg-gray-700 rounded overflow-hidden">
+              <img src="./top sellers/EGS_VALORANT_RiotGames_S2_1200x1600-e4f9165ef5ef86fc591575bdec066bb6.jpg" alt="" class="w-full h-full object-cover transition-transform duration-300 hover:scale-110">
+            </div>
+            <div class="flex flex-col">
+              <span class="font-semibold text-sm">VALORANT</span>
+              <span class="text-xs text-gray-400">Free</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="flex items-center justify-between px-2 py-2 hover:bg-gray-800 rounded cursor-pointer transition-all duration-300 transform hover:scale-[1.02] hover:shadow-lg">
+          <div class="flex items-center space-x-2">
+            <div class="w-12 h-12 bg-gray-700 rounded overflow-hidden">
+              <img src="./top sellers/The_Crew_2_box_art.jpg" alt="" class="w-full h-full object-cover transition-transform duration-300 hover:scale-110">
+            </div>
+            <div class="flex flex-col">
+              <span class="font-semibold text-sm">The crew 2</span>
+            </div>
+          </div>
+          <span class="text-sm font-semibold">₹3,399</span>
+        </div>
+
+        <div class="flex items-center justify-between px-2 py-2 hover:bg-gray-800 rounded cursor-pointer transition-all duration-300 transform hover:scale-[1.02] hover:shadow-lg">
+          <div class="flex items-center space-x-2">
+            <div class="w-12 h-12 bg-gray-700 rounded overflow-hidden">
+              <img src="./top sellers/genshintall_1200x1600-4a5697be3925e8cb1f59725a9830cafc.jpg" alt="" class="w-full h-full object-cover transition-transform duration-300 hover:scale-110">
+            </div>
+            <div class="flex flex-col">
+              <span class="font-semibold text-sm">Genshin Impact</span>
+            </div>
+          </div>
+          <span class="text-sm font-semibold">Free</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Top Upcoming Wishlist -->
+    <div class="flex-1 min-w-[280px] animate-fadeIn delay-500">
+      <h2 class="font-semibold mb-2 cursor-pointer hover:underline transition-all duration-300 hover:text-lime-400">Top Upcoming Wishlist &gt;</h2>
+      <div class="space-y-2">
+        
+        <!-- Repeated cards with same hover/transition -->
+        <div class="flex items-center justify-between px-2 py-2 hover:bg-gray-800 rounded cursor-pointer transition-all duration-300 transform hover:scale-[1.02] hover:shadow-lg">
+          <div class="flex items-center space-x-2">
+            <div class="w-12 h-12 bg-gray-700 rounded overflow-hidden">
+              <img src="./top sellers/Borderlands_4_cover_art.jpg" alt="" class="w-full h-full object-cover transition-transform duration-300 hover:scale-110">
+            </div>
+            <div class="flex flex-col">
+              <span class="font-semibold text-sm">Borderlands®4</span>
+              <span class="text-xs text-gray-400">Available 09/12/25</span>
+            </div>
+          </div>
+          <span class="text-sm font-semibold">₹3,999</span>
+        </div>
+
+        <div class="flex items-center justify-between px-2 py-2 hover:bg-gray-800 rounded cursor-pointer transition-all duration-300 transform hover:scale-[1.02] hover:shadow-lg">
+          <div class="flex items-center space-x-2">
+            <div class="w-12 h-12 bg-gray-700 rounded overflow-hidden">
+              <img src="./top sellers/images (1).jpg" alt="" class="w-full h-full object-cover transition-transform duration-300 hover:scale-110">
+            </div>
+            <div class="flex flex-col">
+              <span class="font-semibold text-sm">Battlefield™ 6 Standard Edition</span>
+              <span class="text-xs text-gray-400">Available 10/10/25</span>
+            </div>
+          </div>
+          <span class="text-sm font-semibold">₹3,999</span>
+        </div>
+
+        <div class="flex items-center justify-between px-2 py-2 hover:bg-gray-800 rounded cursor-pointer transition-all duration-300 transform hover:scale-[1.02] hover:shadow-lg">
+          <div class="flex items-center space-x-2">
+            <div class="w-12 h-12 bg-gray-700 rounded overflow-hidden">
+              <img src="./top sellers/dying.avif" alt="" class="w-full h-full object-cover transition-transform duration-300 hover:scale-110">
+            </div>
+            <div class="flex flex-col">
+              <span class="font-semibold text-sm">Dying Light: The Beast</span>
+              <span class="text-xs text-gray-400">Available 09/19/25</span>
+            </div>
+          </div>
+          <span class="text-sm font-semibold">₹3,360</span>
+        </div>
+
+        <div class="flex items-center justify-between px-2 py-2 hover:bg-gray-800 rounded cursor-pointer transition-all duration-300 transform hover:scale-[1.02] hover:shadow-lg">
+          <div class="flex items-center space-x-2">
+            <div class="w-12 h-12 bg-gray-700 rounded overflow-hidden">
+              <img src="./top sellers/mongil-star-dive-1je4v.jpg" alt="" class="w-full h-full object-cover transition-transform duration-300 hover:scale-110">
+            </div>
+            <div class="flex flex-col">
+              <span class="font-semibold text-sm">MONGIL: STAR DIVE</span>
+              <div class="flex items-center space-x-2 mt-1">
+                <span class="bg-yellow-300 text-black text-xs px-1 rounded animate-pulse">First Run</span>
+                <span class="text-gray-400 text-xs">Coming Soon</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="flex items-center justify-between px-2 py-2 hover:bg-gray-800 rounded cursor-pointer transition-all duration-300 transform hover:scale-[1.02] hover:shadow-lg">
+          <div class="flex items-center space-x-2">
+            <div class="w-12 h-12 bg-gray-700 rounded overflow-hidden">
+              <img src="./top sellers/Tides_of_Annihilation_cover_art.jpg" alt="" class="w-full h-full object-cover transition-transform duration-300 hover:scale-110">
+            </div>
+            <div class="flex flex-col">
+              <span class="font-semibold text-sm">Tides of Annihilation</span>
+              <span class="text-xs text-gray-400">Coming Soon</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+    
+  </div>
+</div>
+
+<!-- Tailwind animations -->
+<style>
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  .animate-fadeIn {
+    animation: fadeIn 0.8s ease forwards;
+  }
+  .delay-200 { animation-delay: 0.2s; }
+  .delay-500 { animation-delay: 0.5s; }
+</style>
+
+
+
+
+
+
+
+
+
+
+<!-- partfortnite -->
+<div class="p-8 max-w-7xl mx-auto">
+  <div class="grid md:grid-cols-3 gap-9">
+    
+    <!-- Card 1 -->
+    <div class="rounded-lg overflow-hidden shadow-lg bg-[#1c1c1c] transform transition-all duration-500 hover:scale-[1.03] hover:shadow-2xl animate-fadeIn">
+      <div class="h-48 w-full overflow-hidden">
+        <img src="./cyberpunk-x-fortnite-collab.avif" alt="Fortnite" class="w-full  object-contain bg-black rounded-t-lg transition-transform duration-500 hover:scale-110">
+      </div>
+      <div class="p-4">
+        <h3 class="text-white font-semibold mb-2 transition-colors duration-300 hover:text-lime-400">Fortnite</h3>
+        <p class="text-gray-300 mb-4">Become an urban outlaw and earn your street cred with Johnny Silverhand and V.</p>
+        <a href="#" class="inline-block bg-lime-400 text-black px-4 py-2 rounded transition-all duration-300 hover:bg-lime-500 hover:scale-105">See In Shop</a>
+      </div>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="rounded-lg overflow-hidden shadow-lg bg-[#1c1c1c] transform transition-all duration-500 hover:scale-[1.03] hover:shadow-2xl animate-fadeIn delay-200">
+      <div class="h-48 w-full overflow-hidden">
+        <img src="./luffy_from_one_piece_with_fortnite_lead.webp" alt="Fortnite" class="w-full  object-contain bg-black rounded-t-lg transition-transform duration-500 hover:scale-110">
+      </div>
+      <div class="p-4">
+        <h3 class="text-white font-semibold mb-2 transition-colors duration-300 hover:text-lime-400">Fortnite</h3>
+        <p class="text-gray-300 mb-4">Go for the crown with the music icon Ice Spice.</p>
+        <a href="#" class="inline-block bg-lime-400 text-black px-4 py-2 rounded transition-all duration-300 hover:bg-lime-500 hover:scale-105">See In Shop</a>
+      </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="rounded-lg overflow-hidden shadow-lg bg-[#1c1c1c] transform transition-all duration-500 hover:scale-[1.03] hover:shadow-2xl animate-fadeIn delay-500">
+      <div class="h-48 w-full overflow-hidden">
+        <img src="./maxresdefault.jpg" alt="Fortnite" class="w-full  object-contain bg-black rounded-t-lg transition-transform duration-500 hover:scale-110">
+      </div>
+      <div class="p-4">
+        <h3 class="text-white font-semibold mb-2 transition-colors duration-300 hover:text-lime-400">Fortnite</h3>
+        <p class="text-gray-300 mb-4">Get Eleven, Chief Hopper, and Demogorgon Outfits in the Item Shop before they disappear into the Upside Down!</p>
+        <a href="#" class="inline-block bg-lime-400 text-black px-4 py-2 rounded transition-all duration-300 hover:bg-lime-500 hover:scale-105">See In Shop</a>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- Tailwind custom animations -->
+<style>
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(15px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  .animate-fadeIn {
+    animation: fadeIn 0.8s ease forwards;
+  }
+  .delay-200 { animation-delay: 0.2s; }
+  .delay-500 { animation-delay: 0.5s; }
+</style>
+
+
+
+
+
+
+
+
+
+
+<div class="relative text-white font-sans px-6 sm:px-12 py-12 overflow-hidden">
+  <!-- Background Image -->
+  <div class="absolute inset-0">
+    <img src="./ae508467-2673-43d5-9fb9-53570ac3a51d.jpg" 
+         alt="Game Pass Background" 
+         class="w-full h-full object-cover opacity-30 scale-105 animate-slowZoom">
+  </div>
+
+  <!-- Content Overlay -->
+  <div class="relative z-10 max-w-4xl lg:max-w-7xl mx-auto animate-fadeIn">
+    
+    <!-- Logo and Title -->
+    <div class="flex items-center space-x-4 mb-6 animate-slideIn">
+      <img src="top sellers/xbox.png" alt="Game Pass Logo" class="w-10 h-10 transition-transform duration-500 hover:rotate-12 hover:scale-110">
+      <div>
+        <h2 class="text-2xl sm:text-3xl font-bold transition-colors duration-300 hover:text-lime-400">GAME PASS</h2>
+        <h1 class="text-3xl sm:text-5xl font-extrabold animate-slideUp">GAME PASS ULTIMATE</h1>
+      </div>
+    </div>
+
+    <!-- Description -->
+    <p class="text-base sm:text-lg mb-4 opacity-90 hover:opacity-100 transition-opacity duration-300">
+      Play new games on day one and enjoy hundreds of high-quality games on console and PC. 
+      There’s always something new to play with Ultimate.
+    </p>
+
+    <!-- Green Parallelogram -->
+    <div class="w-16 h-3 bg-lime-500 -skew-x-12 mb-6 animate-expand"></div>
+
+    <!-- CTA Button -->
+    <a href="#"
+       class="inline-block bg-lime-500 hover:bg-green-600 text-black font-bold py-3 px-6 rounded mb-4 transform transition-all duration-300 hover:scale-105 hover:shadow-xl">
+      JOIN NOW
+    </a>
+
+    <!-- Subscription Note -->
+    <p class="text-xs sm:text-sm text-gray-300 max-w-md animate-fadeIn delay-500">
+      Subscription continues automatically at ₹829.00/month unless cancelled through your Microsoft Account. 
+      See <a href="#" class="underline text-white hover:text-green-400 transition-colors duration-300">terms</a>.
+    </p>
+  </div>
+</div>
+
+<!-- Animations -->
+<style>
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(15px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  .animate-fadeIn {
+    animation: fadeIn 1s ease forwards;
+  }
+  @keyframes slideIn {
+    from { opacity: 0; transform: translateX(-30px); }
+    to { opacity: 1; transform: translateX(0); }
+  }
+  .animate-slideIn {
+    animation: slideIn 1s ease forwards;
+  }
+  @keyframes slideUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  .animate-slideUp {
+    animation: slideUp 1.2s ease forwards;
+  }
+  @keyframes expand {
+    from { width: 0; opacity: 0; }
+    to { width: 4rem; opacity: 1; }
+  }
+  .animate-expand {
+    animation: expand 1s ease forwards;
+  }
+  @keyframes slowZoom {
+    from { transform: scale(1); }
+    to { transform: scale(1.1); }
+  }
+  .animate-slowZoom {
+    animation: slowZoom 20s ease-in-out infinite alternate;
+  }
+  .delay-500 { animation-delay: 0.5s; }
+</style>
+
+
+
+
+
+
+
+
+
+
+<!-- Distribution success stories -->
+<div class="text-white p-8 max-w-7xl mx-auto my-12 rounded-lg">
+  <h2 class="text-2xl font-bold mb-8 animate-fadeIn">Distribution success stories</h2>
+
+  <div class="grid md:grid-cols-2 gap-9">
+    
+    <!-- First Post -->
+    <div class="bg-[#1c1c1c] rounded-lg overflow-hidden shadow-lg flex flex-col transform transition-all duration-500 hover:scale-[1.02] hover:shadow-2xl animate-slideUp">
+      <img 
+        src="./pc-store-img1-resize-blog-1568x880.jpeg" 
+        alt="Epic Games Image" 
+        class="w-full object-contain bg-black hover:scale-105 transition-transform duration-500">
+      <div class="p-4 flex flex-col flex-grow">
+        <p class="text-xs text-gray-400 mb-2">4D AGO</p>
+        <h3 class="text-sm font-semibold mb-2 transition-colors duration-300 hover:text-lime-400">
+          Game developers everywhere: welcome to Windows 11!
+        </h3>
+        <p class="text-sm text-gray-300 mb-4 opacity-90 hover:opacity-100 transition-opacity duration-300">
+          Windows 11 was made for gaming, with new features designed to help creators take their creativity to new heights.
+        </p>
+        <a href="#" class="text-lime-400 hover:underline mt-auto transition-colors duration-300">Read more</a>
+      </div>
+    </div>
+
+    <!-- Second Post -->
+    <div class="bg-[#1c1c1c] rounded-lg overflow-hidden shadow-lg flex flex-col transform transition-all duration-500 hover:scale-[1.02] hover:shadow-2xl animate-slideUp delay-300">
+      <img 
+        src="./roco-casestudy-1568x880-hi-rez.jpeg" 
+        alt="Gamescom 2023" 
+        class="w-full object-contain bg-black hover:scale-105 transition-transform duration-500">
+      <div class="p-4 flex flex-col flex-grow">
+        <p class="text-xs text-gray-400 mb-2">12D AGO</p>
+        <h3 class="text-sm font-semibold mb-2 transition-colors duration-300 hover:text-lime-400">
+          Hi-Rez launches latest Rogue Company game with Azure
+        </h3>
+        <p class="text-sm text-gray-300 mb-4 opacity-90 hover:opacity-100 transition-opacity duration-300">
+          Hi-Rez launches latest Rogue Company game with Azure, confident in scalability, performance
+        </p>
+        <a href="#" class="text-lime-400 hover:underline mt-auto transition-colors duration-300">Read more</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Animations -->
+<style>
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(15px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  .animate-fadeIn {
+    animation: fadeIn 1s ease forwards;
+  }
+  @keyframes slideUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  .animate-slideUp {
+    animation: slideUp 1s ease forwards;
+  }
+  .delay-300 { animation-delay: 0.3s; }
+</style>
+
+
+
+
+
+
+
+
+<!-- footer section -->
+<div class="bg-[#0d0d0d] text-white px-6 py-8 relative">
+  <!-- Social icons -->
+  <div class="flex justify-end space-x-4 mb-8">
+    <a href="#" class="hover:text-gray-400" aria-label="Facebook">
+      <i class="fa-brands fa-facebook-f"></i>
+    </a>
+    <a href="#" class="hover:text-gray-400" aria-label="YouTube">
+<i class="fa-brands fa-instagram"></i>    </a>
+    <a href="#" class="hover:text-gray-400" aria-label="Twitter">
+<i class="fa-brands fa-x-twitter"></i>    </a>
+  </div>
+  
+  <!-- Links grid -->
+  <div class="grid grid-cols-2 md:grid-cols-6 gap-4 mb-8 text-sm text-gray-400">
+    <!-- Games -->
+    <div>
+      <h4 class="font-semibold mb-2">Games</h4>
+      <ul class="space-y-1">
+        <li><a href="#" class="hover:text-white">Halo Infinite</a></li>
+        <li><a href="#" class="hover:text-white">Forza Horizon 5</a></li>
+        <li><a href="#" class="hover:text-white">Gears 5</a></li>
+        <li><a href="#" class="hover:text-white">Sea of Thieves</a></li>
+        <li><a href="#" class="hover:text-white">Minecraft</a></li>
+      </ul>
+    </div>
+    <!-- Services -->
+    <div>
+      <h4 class="font-semibold mb-2">Services</h4>
+      <ul class="space-y-1">
+        <li><a href="#" class="hover:text-white">Xbox Game Pass</a></li>
+        <li><a href="#" class="hover:text-white">Xbox Cloud Gaming</a></li>
+        <li><a href="#" class="hover:text-white">Xbox Live Gold</a></li>
+        <li><a href="#" class="hover:text-white">Xbox App</a></li>
+      </ul>
+    </div>
+    <!-- Consoles -->
+    <div>
+      <h4 class="font-semibold mb-2">Consoles</h4>
+      <ul class="space-y-1">
+        <li><a href="#" class="hover:text-white">Xbox Series X</a></li>
+        <li><a href="#" class="hover:text-white">Xbox Series S</a></li>
+        <li><a href="#" class="hover:text-white">Xbox One</a></li>
+      </ul>
+    </div>
+    <!-- Community -->
+    <div>
+      <h4 class="font-semibold mb-2">Community</h4>
+      <ul class="space-y-1">
+        <li><a href="#" class="hover:text-white">Xbox Forums</a></li>
+        <li><a href="#" class="hover:text-white">Xbox Events</a></li>
+        <li><a href="#" class="hover:text-white">Support</a></li>
+      </ul>
+    </div>
+    <!-- Company -->
+    <div>
+      <h4 class="font-semibold mb-2">Company</h4>
+      <ul class="space-y-1">
+        <li><a href="#" class="hover:text-white">About Xbox</a></li>
+        <li><a href="#" class="hover:text-white">Newsroom</a></li>
+        <li><a href="#" class="hover:text-white">Careers</a></li>
+        <li><a href="#" class="hover:text-white">Investors</a></li>
+      </ul>
+    </div>
+    <!-- Resources -->
+    <div>
+      <h4 class="font-semibold mb-2">Resources</h4>
+      <ul class="space-y-1">
+        <li><a href="#" class="hover:text-white">Xbox Support</a></li>
+        <li><a href="#" class="hover:text-white">Privacy & Cookies</a></li>
+        <li><a href="#" class="hover:text-white">Terms of Use</a></li>
+        <li><a href="#" class="hover:text-white">Accessibility</a></li>
+      </ul>
+    </div>
+  </div>
+  
+  <!-- Footer bottom -->
+  <div class="flex justify-between items-center border-t border-gray-700 pt-4 text-sm text-gray-500">
+    <p>© 2025, Xbox, Inc. All rights reserved. Xbox, Xbox Series X, Xbox Series S, and Xbox Game Pass are trademarks or registered trademarks of Microsoft Corporation in the United States and/or other countries. Other brands or product names are the trademarks of their respective owners.</p>
+  </div>
+</div>
+
+
+
+
+
+  <!-- Script for toggle -->
+  <script>
+    const menuToggle = document.getElementById("menu-toggle");
+    const mobileMenu = document.getElementById("mobile-menu");
+    const menuOpen = document.getElementById("menu-open");
+    const menuClose = document.getElementById("menu-close");
+
+    menuToggle.addEventListener("click", () => {
+      mobileMenu.classList.toggle("hidden");
+      menuOpen.classList.toggle("hidden");
+      menuClose.classList.toggle("hidden");
+    });
+  </script>
+
+
+
+
+</body>
+</html>
